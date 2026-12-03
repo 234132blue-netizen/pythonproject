@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+report/
+.pytest_cache/
+extract.yaml
+*.log
+.vscode/
